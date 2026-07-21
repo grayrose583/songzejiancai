@@ -1,0 +1,43 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+    <defs>
+        <linearGradient id="ogbg" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#050510"/>
+            <stop offset="100%" stop-color="#11111e"/>
+        </linearGradient>
+        <linearGradient id="ogbrand" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#00e5ff"/>
+            <stop offset="50%" stop-color="#7c4dff"/>
+            <stop offset="100%" stop-color="#ff1744"/>
+        </linearGradient>
+    </defs>
+    <rect width="1200" height="630" fill="url(#ogbg)"/>
+    <g opacity="0.1">
+        <line x1="0" y1="100" x2="1200" y2="100" stroke="#00e5ff" stroke-width="1"/>
+        <line x1="0" y1="200" x2="1200" y2="200" stroke="#00e5ff" stroke-width="1"/>
+        <line x1="0" y1="300" x2="1200" y2="300" stroke="#00e5ff" stroke-width="1"/>
+        <line x1="0" y1="400" x2="1200" y2="400" stroke="#00e5ff" stroke-width="1"/>
+        <line x1="0" y1="500" x2="1200" y2="500" stroke="#00e5ff" stroke-width="1"/>
+        <line x1="100" y1="0" x2="100" y2="630" stroke="#00e5ff" stroke-width="1"/>
+        <line x1="200" y1="0" x2="200" y2="630" stroke="#00e5ff" stroke-width="1"/>
+        <line x1="300" y1="0" x2="300" y2="630" stroke="#00e5ff" stroke-width="1"/>
+        <line x1="400" y1="0" x2="400" y2="630" stroke="#00e5ff" stroke-width="1"/>
+        <line x1="500" y1="0" x2="500" y2="630" stroke="#00e5ff" stroke-width="1"/>
+        <line x1="600" y1="0" x2="600" y2="630" stroke="#00e5ff" stroke-width="1"/>
+        <line x1="700" y1="0" x2="700" y2="630" stroke="#00e5ff" stroke-width="1"/>
+        <line x1="800" y1="0" x2="800" y2="630" stroke="#00e5ff" stroke-width="1"/>
+        <line x1="900" y1="0" x2="900" y2="630" stroke="#00e5ff" stroke-width="1"/>
+        <line x1="1000" y1="0" x2="1000" y2="630" stroke="#00e5ff" stroke-width="1"/>
+        <line x1="1100" y1="0" x2="1100" y2="630" stroke="#00e5ff" stroke-width="1"/>
+    </g>
+    <circle cx="950" cy="315" r="180" fill="none" stroke="url(#ogbrand)" stroke-width="2" opacity="0.4"/>
+    <circle cx="950" cy="315" r="120" fill="none" stroke="url(#ogbrand)" stroke-width="1.5" opacity="0.6"/>
+    <circle cx="950" cy="315" r="60" fill="url(#ogbrand)" opacity="0.4"/>
+    <g transform="translate(80, 240)">
+        <path d="M40 8 L72 24 L72 56 L40 72 L8 56 L8 24 Z" fill="none" stroke="url(#ogbrand)" stroke-width="3"/>
+        <circle cx="40" cy="40" r="8" fill="url(#ogbrand)"/>
+    </g>
+    <text x="180" y="290" font-family="Inter, sans-serif" font-size="64" font-weight="800" fill="#ffffff" letter-spacing="-2">songzejiancai</text>
+    <text x="180" y="340" font-family="JetBrains Mono, monospace" font-size="32" font-weight="400" fill="#00e5ff">.com</text>
+    <text x="80" y="420" font-family="Inter, sans-serif" font-size="28" font-weight="500" fill="#a4a8bd">Privacy-First Digital Craftsmanship</text>
+    <text x="80" y="460" font-family="JetBrains Mono, monospace" font-size="20" font-weight="400" fill="#6b6f85">Virginia Innovation Center · USA</text>
+</svg>

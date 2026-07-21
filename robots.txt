@@ -1,0 +1,16 @@
+# songzejiancai.com robots.txt
+# Last updated: 2026-07-21
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://songzejiancai.com/sitemap.xml
+
+# Crawl-delay (optional, polite)
+Crawl-delay: 1
+
+# Disallow common admin / system paths (defensive)
+Disallow: /admin/
+Disallow: /private/
+Disallow: /*.json$

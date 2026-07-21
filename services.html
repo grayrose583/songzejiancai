@@ -1,0 +1,499 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>Services & Capabilities | songzejiancai.com 鈥?Procedural, Privacy-First, Native Engineering</title>
+    <meta name="description" content="Explore songzejiancai's full capability stack: procedural audio & visual engines, local-first privacy vaults, immersive interaction design, native app development, performance engineering, and our eight-app utility matrix.">
+    <meta name="keywords" content="songzejiancai services, procedural generation, local-first architecture, immersive UI, app development, privacy engineering, native iOS, native Android, performance engineering, design systems">
+    <meta name="author" content="songzejiancai.com">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+    <meta name="googlebot" content="index, follow">
+    <meta name="rating" content="general">
+    <meta name="distribution" content="global">
+    <meta name="revisit-after" content="7 days">
+    <meta name="language" content="English">
+    <meta name="geo.region" content="US-VA">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="songzejiancai.com">
+    <meta property="og:title" content="Services & Capabilities | songzejiancai.com">
+    <meta property="og:description" content="Procedural generation 路 Privacy vaults 路 Immersive interaction 路 Native engineering.">
+    <meta property="og:url" content="https://songzejiancai.com/services.html">
+    <meta property="og:image" content="https://songzejiancai.com/images/og-cover.svg">
+    <meta property="og:locale" content="en_US">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Services | songzejiancai.com">
+    <meta name="twitter:description" content="Procedural 路 Privacy-First 路 Native. Explore our full engineering stack.">
+    <meta name="twitter:image" content="https://songzejiancai.com/images/og-cover.svg">
+
+    <link rel="canonical" href="https://songzejiancai.com/services.html">
+    <link rel="alternate" hreflang="en" href="https://songzejiancai.com/services.html">
+
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <link rel="apple-touch-icon" href="images/favicon.svg">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;700&family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "serviceType": "Software Engineering & Product Design",
+        "provider": {
+            "@type": "Organization",
+            "name": "songzejiancai.com",
+            "url": "https://songzejiancai.com"
+        },
+        "areaServed": "Worldwide",
+        "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Engineering Capabilities",
+            "itemListElement": [
+                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Procedural Audio & Visual Generation"}},
+                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Privacy-First Architecture"}},
+                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Immersive Interaction Design"}},
+                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Native Mobile App Development"}}
+            ]
+        }
+    }
+    </script>
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+    <div class="matrix-rain" aria-hidden="true"><canvas id="matrix-canvas"></canvas></div>
+
+    <header class="site-header" id="site-header">
+        <div class="container header-container">
+            <a href="index.html" class="brand" aria-label="songzejiancai home">
+                <svg class="brand-mark" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <defs><linearGradient id="brandGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#00e5ff"/><stop offset="50%" stop-color="#7c4dff"/><stop offset="100%" stop-color="#ff1744"/></linearGradient></defs>
+                    <path d="M32 4 L58 18 L58 46 L32 60 L6 46 L6 18 Z" fill="none" stroke="url(#brandGrad)" stroke-width="2.5"/>
+                    <path d="M32 14 L48 22 L48 42 L32 50 L16 42 L16 22 Z" fill="none" stroke="url(#brandGrad)" stroke-width="1.5" opacity="0.6"/>
+                    <circle cx="32" cy="32" r="6" fill="url(#brandGrad)"/>
+                    <circle cx="32" cy="32" r="3" fill="#0a0a14"/>
+                </svg>
+                <span class="brand-text">
+                    <span class="brand-name">songzejiancai</span>
+                    <span class="brand-tld">.com</span>
+                </span>
+            </a>
+            <nav class="primary-nav" aria-label="Primary navigation">
+                <ul>
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="services.html" class="nav-link active" aria-current="page">Services</a></li>
+                    <li><a href="advantages.html" class="nav-link">Advantages</a></li>
+                    <li><a href="news.html" class="nav-link">Newsroom</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-cta">
+                <a href="contact.html" class="btn btn-primary btn-sm"><span>Get in Touch</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+            </div>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Open navigation menu" aria-expanded="false"><span></span><span></span><span></span></button>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <div class="breadcrumbs">
+                    <a href="index.html">Home</a>
+                    <span class="sep">/</span>
+                    <span>Services</span>
+                </div>
+                <div class="page-header-content" data-animate="fade-up">
+                    <span class="page-eyebrow">// CAPABILITIES MATRIX</span>
+                    <h1 class="page-title">End-to-End <span class="gradient-text">Engineering Craft</span></h1>
+                    <p class="page-lead">
+                        From procedural algorithms and on-device encryption to pixel-perfect native
+                        interfaces 鈥?every layer of the product stack, owned and operated by one team.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Service: Procedural -->
+        <section class="service-section" id="procedural">
+            <div class="container">
+                <div class="service-block" data-animate="fade-up">
+                    <div class="service-info">
+                        <span class="section-eyebrow">// 01 路 PROCEDURAL ENGINE</span>
+                        <h2 class="section-title">Generative systems that <span class="gradient-text">never repeat</span></h2>
+                        <p>
+                            We build engines that synthesize 鈥?not retrieve. Sound, layout, motion,
+                            and form are computed at runtime from primitives, seeds, and contextual
+                            input. The output is infinite, organic, and personal.
+                        </p>
+                        <ul class="pillar-list">
+                            <li>Real-time audio synthesis (additive, granular, wavetable)</li>
+                            <li>Procedural layout & motion grammars</li>
+                            <li>Deterministic seeded randomness (Mulberry32 / SplitMix64)</li>
+                            <li>GPU-accelerated noise & texture pipelines</li>
+                            <li>Organic data clustering & retrieval-by-mood</li>
+                        </ul>
+                        <div class="service-tech">
+                            <span>WebAudio</span><span>AVFoundation</span><span>Metal</span><span>OpenSL ES</span><span>JUCE</span>
+                        </div>
+                    </div>
+                    <div class="service-visual">
+                        <div class="visual-card">
+                            <div class="visual-header">
+                                <span class="visual-dot"></span>
+                                <span class="visual-dot"></span>
+                                <span class="visual-dot"></span>
+                                <span class="visual-title">procedural_engine.core</span>
+                            </div>
+                            <div class="visual-canvas">
+                                <canvas id="procedural-canvas" width="400" height="300"></canvas>
+                            </div>
+                            <div class="visual-stats">
+                                <div><span class="vs-num" id="seed-counter">0</span><span class="vs-lbl">SEEDS</span></div>
+                                <div><span class="vs-num" id="frames-counter">0</span><span class="vs-lbl">FRAMES/S</span></div>
+                                <div><span class="vs-num">鈭?/span><span class="vs-lbl">VARIANTS</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Service: Privacy Vault -->
+        <section class="service-section alt" id="privacy">
+            <div class="container">
+                <div class="service-block reverse" data-animate="fade-up">
+                    <div class="service-info">
+                        <span class="section-eyebrow">// 02 路 PRIVACY VAULT</span>
+                        <h2 class="section-title">Local-first <span class="gradient-text">encryption</span></h2>
+                        <p>
+                            Data belongs to the user 鈥?period. We design products where the default
+                            storage location is the device, encrypted with hardware-rooted keys.
+                            Cloud sync is opt-in, end-to-end, and visible.
+                        </p>
+                        <ul class="pillar-list">
+                            <li>AES-256-GCM / ChaCha20-Poly1305 on-device encryption</li>
+                            <li>Hardware-backed keys (Secure Enclave, StrongBox, TPM)</li>
+                            <li>Zero-knowledge backup & sync protocols</li>
+                            <li>GDPR / CCPA / PIPL compliant by design</li>
+                            <li>User-readable data ledger & one-tap export</li>
+                        </ul>
+                        <div class="service-tech">
+                            <span>CryptoKit</span><span>Tink</span><span>libsodium</span><span>SQLCipher</span><span>Keychain</span>
+                        </div>
+                    </div>
+                    <div class="service-visual">
+                        <div class="visual-card">
+                            <div class="vault-stack">
+                                <div class="vault-layer"><span class="layer-num">L7</span><span class="layer-name">Application</span><span class="layer-status">SECURED</span></div>
+                                <div class="vault-layer"><span class="layer-num">L6</span><span class="layer-name">Presentation</span><span class="layer-status">SECURED</span></div>
+                                <div class="vault-layer"><span class="layer-num">L5</span><span class="layer-name">Session</span><span class="layer-status">SECURED</span></div>
+                                <div class="vault-layer"><span class="layer-num">L4</span><span class="layer-name">Transport</span><span class="layer-status">ENCRYPTED</span></div>
+                                <div class="vault-layer"><span class="layer-num">L3</span><span class="layer-name">Encryption</span><span class="layer-status">AES-256</span></div>
+                                <div class="vault-layer"><span class="layer-num">L2</span><span class="layer-name">Storage</span><span class="layer-status">LOCAL-ONLY</span></div>
+                                <div class="vault-layer"><span class="layer-num">L1</span><span class="layer-name">Hardware Root</span><span class="layer-status">SE / TPM</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Service: Interaction -->
+        <section class="service-section" id="interaction">
+            <div class="container">
+                <div class="service-block" data-animate="fade-up">
+                    <div class="service-info">
+                        <span class="section-eyebrow">// 03 路 IMMERSIVE INTERACTION</span>
+                        <h2 class="section-title">Designing beyond the <span class="gradient-text">touch layer</span></h2>
+                        <p>
+                            The interface is no longer flat. We design for haptics, gyroscope,
+                            ambient light, depth, and spatial audio 鈥?the inputs that make digital
+                            experience feel physical.
+                        </p>
+                        <ul class="pillar-list">
+                            <li>Choreographed motion design (60fps, spring physics)</li>
+                            <li>Haptic grammar & tactile feedback systems</li>
+                            <li>Sensor fusion: motion, depth, ambient, biometric</li>
+                            <li>Spatial audio & 3D soundscapes</li>
+                            <li>visionOS / ARKit / SceneKit spatial scenes</li>
+                        </ul>
+                        <div class="service-tech">
+                            <span>Core Haptics</span><span>RealityKit</span><span>ARKit</span><span>SwiftUI</span><span>Lottie</span>
+                        </div>
+                    </div>
+                    <div class="service-visual">
+                        <div class="visual-card">
+                            <div class="wave-cluster">
+                                <div class="wave wave-1"><svg viewBox="0 0 300 60"><path d="M0 30 Q75 0 150 30 T300 30" stroke="#00e5ff" stroke-width="2" fill="none"/></svg></div>
+                                <div class="wave wave-2"><svg viewBox="0 0 300 60"><path d="M0 30 Q75 60 150 30 T300 30" stroke="#7c4dff" stroke-width="2" fill="none"/></svg></div>
+                                <div class="wave wave-3"><svg viewBox="0 0 300 60"><path d="M0 30 Q75 0 150 30 T300 30" stroke="#ff1744" stroke-width="2" fill="none"/></svg></div>
+                                <div class="wave wave-4"><svg viewBox="0 0 300 60"><path d="M0 30 Q75 60 150 30 T300 30" stroke="#ffd600" stroke-width="2" fill="none"/></svg></div>
+                                <div class="wave wave-5"><svg viewBox="0 0 300 60"><path d="M0 30 Q75 0 150 30 T300 30" stroke="#76ff03" stroke-width="2" fill="none"/></svg></div>
+                            </div>
+                            <div class="interaction-grid">
+                                <div class="ig-cell"><div class="ig-pulse"></div><span>HAPTIC</span></div>
+                                <div class="ig-cell"><div class="ig-pulse"></div><span>GYRO</span></div>
+                                <div class="ig-cell"><div class="ig-pulse"></div><span>DEPTH</span></div>
+                                <div class="ig-cell"><div class="ig-pulse"></div><span>LIGHT</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Service: Native App Matrix -->
+        <section class="service-section alt" id="apps">
+            <div class="container">
+                <div class="service-block reverse" data-animate="fade-up">
+                    <div class="service-info">
+                        <span class="section-eyebrow">// 04 路 APP MATRIX</span>
+                        <h2 class="section-title">Eight shipped <span class="gradient-text">utility apps</span></h2>
+                        <p>
+                            Our public product surface. Eight focused tools in the productivity,
+                            fitness, collecting, real-estate, ideation, and personal-finance domains.
+                            Each lives in the App Store, fully local-first, no account required.
+                        </p>
+                        <div class="app-list">
+                            <div class="app-list-item">
+                                <span class="app-num">01</span>
+                                <div>
+                                    <strong>FlowForge</strong>
+                                    <span>Local workflow automation scripts for macOS & iOS</span>
+                                </div>
+                            </div>
+                            <div class="app-list-item">
+                                <span class="app-num">02</span>
+                                <div>
+                                    <strong>CurioValue</strong>
+                                    <span>Dynamic valuation tracker for collections & memorabilia</span>
+                                </div>
+                            </div>
+                            <div class="app-list-item">
+                                <span class="app-num">03</span>
+                                <div>
+                                    <strong>PostureLog</strong>
+                                    <span>Sensor-driven posture & rep training recorder</span>
+                                </div>
+                            </div>
+                            <div class="app-list-item">
+                                <span class="app-num">04</span>
+                                <div>
+                                    <strong>DeedVault</strong>
+                                    <span>Encrypted document locker for property & contracts</span>
+                                </div>
+                            </div>
+                            <div class="app-list-item">
+                                <span class="app-num">05</span>
+                                <div>
+                                    <strong>SparkDeck</strong>
+                                    <span>Inspiration-fragment organizer with auto-clustering</span>
+                                </div>
+                            </div>
+                            <div class="app-list-item">
+                                <span class="app-num">06</span>
+                                <div>
+                                    <strong>CycleBudget</strong>
+                                    <span>Cyclical, envelope-based personal budget engine</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="service-visual">
+                        <div class="phone-mockup">
+                            <div class="phone-frame">
+                                <div class="phone-notch"></div>
+                                <div class="phone-screen">
+                                    <div class="phone-app-grid">
+                                        <div class="phone-app"><div class="phone-icon" style="background:linear-gradient(135deg,#00e5ff,#7c4dff)"></div><span>FlowForge</span></div>
+                                        <div class="phone-app"><div class="phone-icon" style="background:linear-gradient(135deg,#7c4dff,#ff1744)"></div><span>CurioValue</span></div>
+                                        <div class="phone-app"><div class="phone-icon" style="background:linear-gradient(135deg,#ff1744,#ffd600)"></div><span>PostureLog</span></div>
+                                        <div class="phone-app"><div class="phone-icon" style="background:linear-gradient(135deg,#00e5ff,#ffd600)"></div><span>DeedVault</span></div>
+                                        <div class="phone-app"><div class="phone-icon" style="background:linear-gradient(135deg,#7c4dff,#00e5ff)"></div><span>SparkDeck</span></div>
+                                        <div class="phone-app"><div class="phone-icon" style="background:linear-gradient(135deg,#ffd600,#ff1744)"></div><span>CycleBudget</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Engagement Models -->
+        <section class="engagement">
+            <div class="container">
+                <div class="section-header" data-animate="fade-up">
+                    <span class="section-eyebrow">// 05 路 ENGAGEMENT MODELS</span>
+                    <h2 class="section-title">Three ways to <span class="gradient-text">work together</span></h2>
+                    <p class="section-lead">Pick the model that fits your stage, your team, and your timeline.</p>
+                </div>
+                <div class="engagement-grid">
+                    <div class="engagement-card" data-animate="fade-up" data-delay="50">
+                        <div class="ec-tag">STUDIO</div>
+                        <h3>End-to-End Product</h3>
+                        <p>From research and concept through ship and stewardship 鈥?we own the full lifecycle and deliver a production-grade product.</p>
+                        <ul>
+                            <li>12鈥?4 week delivery</li>
+                            <li>Dedicated cross-functional squad</li>
+                            <li>Weekly demos, monthly milestones</li>
+                        </ul>
+                        <a href="contact.html" class="ec-link">Request brief <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+                    </div>
+                    <div class="engagement-card featured" data-animate="fade-up" data-delay="100">
+                        <div class="ec-tag">EMBEDDED</div>
+                        <h3>Engineering Augmentation</h3>
+                        <p>Our engineers join your team, adopt your rituals, and ship alongside yours. We fit in 鈥?without lowering the bar.</p>
+                        <ul>
+                            <li>2鈥?2 month engagements</li>
+                            <li>Senior / staff-level engineers</li>
+                            <li>Native or cross-platform</li>
+                        </ul>
+                        <a href="contact.html" class="ec-link">Request squad <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+                    </div>
+                    <div class="engagement-card" data-animate="fade-up" data-delay="150">
+                        <div class="ec-tag">RETAIN</div>
+                        <h3>Long-Term Stewardship</h3>
+                        <p>After launch, we keep watching. Quarterly roadmaps, SLAs, performance reviews, and continuous iteration.</p>
+                        <ul>
+                            <li>Quarterly planning cycles</li>
+                            <li>24/7 incident response</li>
+                            <li>Health & growth metrics</li>
+                        </ul>
+                        <a href="contact.html" class="ec-link">Discuss retainer <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="cta-section">
+            <div class="container">
+                <div class="cta-card" data-animate="scale-in">
+                    <div class="cta-glow"></div>
+                    <div class="cta-grid-bg" aria-hidden="true"></div>
+                    <div class="cta-content">
+                        <span class="section-eyebrow">// NEXT STEP</span>
+                        <h2 class="cta-title">Have a brief? <span class="gradient-text">Let's read it together.</span></h2>
+                        <p class="cta-text">Send a paragraph, a deck, or a sketch 鈥?we'll reply within two business days with a clear, honest take.</p>
+                        <div class="cta-actions">
+                            <a href="contact.html" class="btn btn-primary btn-lg"><span>Send a Brief</span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+                            <a href="advantages.html" class="btn btn-ghost btn-lg">See Our Edge</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="index.html" class="brand">
+                        <svg class="brand-mark" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                            <path d="M32 4 L58 18 L58 46 L32 60 L6 46 L6 18 Z" fill="none" stroke="url(#brandGrad)" stroke-width="2.5"/>
+                            <circle cx="32" cy="32" r="6" fill="url(#brandGrad)"/>
+                        </svg>
+                        <span class="brand-text">
+                            <span class="brand-name">songzejiancai</span>
+                            <span class="brand-tld">.com</span>
+                        </span>
+                    </a>
+                    <p class="footer-tagline">Engineering minimalist, privacy-first digital products from the Virginia Innovation Center 鈥?for the world.</p>
+                    <address class="footer-address">
+                        Virginia Innovation Center, USA<br>
+                        <a href="mailto:support@songzejiancai.com">support@songzejiancai.com</a><br>
+                        <a href="mailto:contact@songzejiancai.com">contact@songzejiancai.com</a>
+                    </address>
+                </div>
+                <div class="footer-col">
+                    <h4>Studio</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="advantages.html">Advantages</a></li>
+                        <li><a href="news.html">Newsroom</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Capabilities</h4>
+                    <ul>
+                        <li><a href="services.html#procedural">Procedural Engine</a></li>
+                        <li><a href="services.html#privacy">Privacy Vault</a></li>
+                        <li><a href="services.html#interaction">Immersive Interaction</a></li>
+                        <li><a href="services.html#apps">App Matrix</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="terms-of-service.html">Terms of Service</a></li>
+                        <li><a href="privacy-policy.html#cookies">Cookie Notice</a></li>
+                        <li><a href="privacy-policy.html#dmca">DMCA</a></li>
+                        <li><a href="privacy-policy.html#children">Children's Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="year">2026</span> songzejiancai.com 鈥?Virginia Innovation Center. All rights reserved.</p>
+                <div class="footer-meta"><span>Built with semantic HTML, modern CSS, and zero-tracker JS.</span></div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/particles.js"></script>
+    <script>
+        // Procedural canvas demo
+        (function() {
+            const c = document.getElementById('procedural-canvas');
+            if (!c) return;
+            const ctx = c.getContext('2d');
+            let t = 0;
+            function draw() {
+                ctx.fillStyle = 'rgba(5,5,16,0.2)';
+                ctx.fillRect(0, 0, 400, 300);
+                for (let i = 0; i < 30; i++) {
+                    const x = 200 + Math.sin(t * 0.01 + i * 0.3) * 150;
+                    const y = 150 + Math.cos(t * 0.013 + i * 0.4) * 100;
+                    const r = 3 + Math.sin(t * 0.02 + i) * 2;
+                    ctx.beginPath();
+                    ctx.arc(x, y, r, 0, Math.PI * 2);
+                    const grad = ctx.createRadialGradient(x, y, 0, x, y, r);
+                    grad.addColorStop(0, ['#00e5ff', '#7c4dff', '#ff1744', '#ffd600'][i % 4]);
+                    grad.addColorStop(1, 'transparent');
+                    ctx.fillStyle = grad;
+                    ctx.fill();
+                }
+                t++;
+                requestAnimationFrame(draw);
+            }
+            draw();
+            // Animate counters
+            let seeds = 0, frames = 0;
+            setInterval(() => {
+                seeds += Math.floor(Math.random() * 7);
+                frames = Math.floor(58 + Math.random() * 4);
+                document.getElementById('seed-counter').textContent = seeds.toLocaleString();
+                document.getElementById('frames-counter').textContent = frames;
+            }, 200);
+        })();
+    </script>
+</body>
+</html>
